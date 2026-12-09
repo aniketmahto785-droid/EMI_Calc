@@ -1,0 +1,266 @@
+/* Global CSS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+
+
+/* background:#1E3A5F; */
+
+body {
+  background-image: url('./assets/calc2.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Main Container */
+
+.main-container {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 30px;
+  padding: 30px 20px;
+}
+
+
+/* Calculator Card */
+
+.calculator {
+  width: 100%;
+  max-width: 420px;
+  min-width: 0;
+  padding: 30px;
+
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Heading */
+
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.heading h1 {
+  color: #2563EB;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.heading p {
+  color: #8993a4;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* Input Fields */
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #34445e;
+  margin-bottom: 9px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px;
+
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+
+  outline: none;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #4778d9;
+  box-shadow: 0 0 0 3px rgba(71, 120, 217, 0.1);
+}
+
+
+/* Calculate Button */
+
+button {
+  width: 100%;
+  padding: 13px;
+
+  background: #1D4ED8;
+  color: white;
+  border: none;
+  border-radius: 7px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2855aa;
+}
+
+
+/* Error Message */
+
+.error {
+  color: #dc4545;
+  font-size: 13px;
+  margin-top: 14px;
+  text-align: center;
+}
+
+
+/* Results Card */
+
+.result {
+  width: 100%;
+  max-width: 320px;
+  min-width: 0;
+  padding: 25px;
+
+  border-radius: 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.result h2 {
+  color: #2563EB;
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+
+
+/* Result Boxes */
+
+.result-box {
+  background: #edf3ff;
+  padding: 18px;
+
+  border-radius: 8px;
+  margin-bottom: 15px;
+
+  border-left: 4px solid #3568c9;
+}
+
+.result-box p {
+  color: #71809a;
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+
+.result-box h3 {
+  color: #315fb9;
+  font-size: 21px;
+  overflow-wrap: anywhere;
+}
+
+
+/* Interest Box */
+
+.interest-box {
+  background: #f0f8f3;
+  border-left: 4px solid #36a269;
+}
+
+.interest-box h3 {
+  color: #26945c;
+}
+
+
+/* Total Payment */
+
+.result-box:last-child {
+  background: #f3f6fa;
+  border-left: 4px solid #64748b;
+}
+
+.result-box:last-child h3 {
+  color: #34445e;
+}
+
+
+/* Medium Screens */
+
+@media screen and (max-width: 850px) {
+
+  .main-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .calculator {
+    max-width: 420px;
+  }
+
+  .result {
+    max-width: 420px;
+  }
+
+}
+
+
+/* Small Mobile Screens */
+
+@media screen and (max-width: 480px) {
+
+  .main-container {
+    padding: 20px 15px;
+    gap: 18px;
+  }
+
+  .calculator,
+  .result {
+    padding: 22px;
+    width: 100%;
+  }
+
+  .heading h1 {
+    font-size: 22px;
+  }
+
+  .result-box h3 {
+    font-size: 19px;
+  }
+
+}
